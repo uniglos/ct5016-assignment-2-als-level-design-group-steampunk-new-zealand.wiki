@@ -7,3 +7,5 @@ Next, a node map was created to put the ideas from the mood board into a level d
 Finally, before creating the physical level, a map was created for a starting point for creating the level in the engine. It would help to prevent Blank Page Syndrome (Rebecca Moden, 2022) from happening when first loading up the engine. Bends and turns were added to prevent the level seeming to open and as if it were a straight line. A fork in the level was added to add a feel of options and freedom within the level. The key was planned to be added in one of the dead-ends as it would cause the player to search across the level for the key as they would most likely skip across any dead-ends to race to the end.
 <img width="930" height="931" alt="image_2026-05-14_141329955" src="https://github.com/user-attachments/assets/0bfb7239-81ed-42a9-ab42-47d760827d86" />
 
+
+<img width="1692" height="916" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/e9f0a35b-22c1-40c7-ade8-526125c94ed5" />
