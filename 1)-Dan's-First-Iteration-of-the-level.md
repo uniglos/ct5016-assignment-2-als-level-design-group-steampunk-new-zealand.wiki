@@ -1,9 +1,9 @@
 This project started off with the theme of 'Steampunk New Zealand' and immediately brainstorming began. Quickly, the idea of a floating city came about due to similarities between the theme and the beginning of Bioshock Infinite, where the player starts on the ground and is then taken up to floating city high above the clouds. The flying city idea helped add the extra theme of New Zealand as it was possible to add New Zealand landscape beneath the city. The landscape would be instantly recognisable as New Zealand has some iconic and unique landscapes. A mood board was then created to put all of these ideas in one place.
 <img width="1836" height="554" alt="image_2026-05-14_142700994" src="https://github.com/user-attachments/assets/809d65c5-7855-4431-a78f-ae7d80119c81" />
 
-
+Next, a node map was created to put the ideas from the mood board into a level design. Both stealth sections and action sections were added. The stealth was created as an optional path to go down due to the fact that many people do not like any stealth parts in games. A key and locked door system was also added for extra depth to the level and to stop the level feeling so linear.
 <img width="1699" height="429" alt="image_2026-05-14_141943851" src="https://github.com/user-attachments/assets/bb89ad83-e87d-452e-9522-fcc21d06cf84" />
 
-
+Finally, before creating the physical level, a map was created for a starting point for creating the level in the engine. It would help to prevent Blank Page Syndrome (Rebecca Moden, 2022) from happening when first loading up the engine. Bends and turns were added to prevent the level seeming to open and as if it were a straight line. A fork in the level was added to add a feel of options and freedom within the level. The key was planned to be added in one of the dead-ends as it would cause the player to search across the level for the key as they would most likely skip across any dead-ends to race to the end.
 <img width="930" height="931" alt="image_2026-05-14_141329955" src="https://github.com/user-attachments/assets/0bfb7239-81ed-42a9-ab42-47d760827d86" />
 
