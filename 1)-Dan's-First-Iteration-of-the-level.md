@@ -8,4 +8,4 @@ Finally, before creating the physical level, a map was created for a starting po
 <img width="930" height="931" alt="image_2026-05-14_141329955" src="https://github.com/user-attachments/assets/0bfb7239-81ed-42a9-ab42-47d760827d86" />
 
 
-<img width="1692" height="916" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/e9f0a35b-22c1-40c7-ade8-526125c94ed5" />
+<img width="1692" height="458" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/e9f0a35b-22c1-40c7-ade8-526125c94ed5" />
