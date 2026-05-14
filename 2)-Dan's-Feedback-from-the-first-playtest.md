@@ -1,1 +1,3 @@
-v
+After creating the first iteration of the level, a playtest happened. During this playtest, people were asked for feedback for the level that they just played. Each question of this feedback form was created to provide a high level of important feedback to improve on the level. The first question was 'How fun was the level?' with a scale of 1 to 10 provided. There was a range of answers from 1 to 10 which meant a lot of work was needed on the level, and an in-depth level of investigation was needed. 
+<img width="1111" height="474" alt="image_2026-05-14_155602900" src="https://github.com/user-attachments/assets/d5868f28-422e-4f48-8023-7d69e3fe2960" />
+
