@@ -1,1 +1,1 @@
-Overall, My level has undergone 
+Overall, My level has undergone massive changes throughout its lifecycle, going from a dark level with confusing puzzles and a lack of theme to a more refined horror experience with more accessible puzzles
