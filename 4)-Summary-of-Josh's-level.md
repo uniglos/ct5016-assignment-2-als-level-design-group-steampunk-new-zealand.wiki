@@ -1,1 +1,1 @@
-Overall, My level has undergone massive changes throughout its lifecycle, going from a dark level with confusing puzzles and a lack of theme to a more refined horror experience with more accessible puzzles
+Overall, My level has undergone massive changes throughout its lifecycle, going from a dark level with confusing puzzles and a lack of theme to a more refined horror experience with more accessible puzzles. During the first play test players noted upon how difficult it was to see and progress throughout the level 
