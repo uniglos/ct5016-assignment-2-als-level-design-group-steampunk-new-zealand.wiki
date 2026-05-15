@@ -13,3 +13,7 @@ Next i made a node map to try and plan out how i wanted the level to flow and to
 
 <img width="1235" height="686" alt="image" src="https://github.com/user-attachments/assets/f2eff56f-1f0b-4bbc-8b02-2a0cc7aea6fb" />
 
+<img width="2557" height="1220" alt="image" src="https://github.com/user-attachments/assets/77ccfc3a-da0c-4a05-9223-155d4c7fc0c5" />
+
+<img width="2556" height="1218" alt="image" src="https://github.com/user-attachments/assets/ae21ab19-2e76-4bb6-8979-bb9788197548" />
+
