@@ -1,4 +1,4 @@
-During the first playtest i was able to gather feedback for the first iteration of my level.
+During the first playtest i was able to gather feedback for the first iteration of my level and then use this to build and improve upon my level. The questions each player was asked are detailed below.
 
 <img width="958" height="751" alt="image" src="https://github.com/user-attachments/assets/7f3ffbea-7a1d-4e1c-879a-e27585b59ed6" />
 
