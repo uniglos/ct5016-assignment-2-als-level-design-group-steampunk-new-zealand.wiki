@@ -16,6 +16,8 @@ The penultimate question was 'Did you find any glitches during your playthrough?
 The final question was a simple question, 'Would you play this level again?'. This question had similar intentions as the first question, to find any people that were dissatisfied with the level and look closely at their answers and discover what was truly wrong with the level. A total of 76.5% of players said that they would play this level again, while 23.5% of players said that they would not play this level again. Looking closely at that 23.5%, it was discovered that those players were discovering the glitches, finding troubles with the cover and feeling the emptiness or overcrowding of the enemies. This meant that these issues were a priority as it was causing players to come out of the level highly dissatisfied. 
 <img width="1141" height="424" alt="image_2026-05-15_012433688" src="https://github.com/user-attachments/assets/0e5d34b2-924e-4f29-b901-ab5b9457ea21" />
 
+Collecting all of this feedback resulted in the second iteration of this level. Noticeable differences were adding more cover to the level such as trees, bushes, and benches; and the addition of thematic objects such as cogs and large chimneys. Less noticeable differences included a slight move and rotation of the enemies to make them feel more intense and close-up in some parts of the level and far away and separated in other parts.
+<img width="1692" height="916" alt="HighresScreenshot00001" src="https://github.com/user-attachments/assets/1cdec44d-8e26-4830-8980-52e6694de563" />
 
 
 
